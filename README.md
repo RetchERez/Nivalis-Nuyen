@@ -6,6 +6,8 @@ Nuyen: replaces the Lim currency name and icons in Nivalis Nights
 
 **[Download v1.0](https://github.com/RetchERez/Nivalis-Nuyen/releases/latest)** · [Nexus Mods page](https://www.nexusmods.com/nivalisnights/mods/212) · [Legal notice](LEGAL.md)
 
+![Nuyen](images/screenshot-1.jpg)
+
 You need your own copy of Nivalis Nights. The game is not included.
 
 ---
